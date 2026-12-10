@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /portfolio-pdf.html
 Disallow: /linkedin-carousel.html
-Sitemap: https://ram-id.github.io/sitemap.xml
+Sitemap: https://ram-id.github.io/portofolio-m.rhamdhani/sitemap.xml
