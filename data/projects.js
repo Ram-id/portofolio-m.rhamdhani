@@ -1,0 +1,375 @@
+/*
+ * Katalog karya Muhammad Rhamdhani — Ram House Studio.
+ * Kategori project: ai_saas | web_app | desktop_tool
+ * Recap desain diklasifikasikan rapi ke 5 kategori:
+ *   01 Packaging & Produk -> 02 Branding & Apparel -> 03 Komersial & Digital Imaging -> 04 Logo -> 05 Media Sosial & Publikasi
+ */
+window.RHS_DATA = {
+  owner: {
+    name: "Muhammad Rhamdhani",
+    role: "Independent Digital Builder",
+    studio_space: "Ram House Studio",
+    tagline: "Learning by making.",
+  },
+
+  categories: [
+    { id: "ai_saas", label: "AI & SaaS" },
+    { id: "web_app", label: "Web App & PWA" },
+    { id: "desktop_tool", label: "Desktop Tool" },
+  ],
+
+  projects: [
+    {
+      id: "contentlab",
+      name: "ContentLab AI Studio",
+      version: "2.0",
+      category: "ai_saas",
+      featured: true,
+      status: "Live",
+      year: 2026,
+      accent_color: "#6366F1",
+      role: "Creator & Builder",
+      icon: "assets/img/contentlab/logo.jpg",
+      tagline: "Satu link, jadi carousel siap posting. Artikel, video YouTube, atau PDF diubah menjadi slide 1080p dalam hitungan detik.",
+      key_features: [
+        "Multi-source 4-in-1: link berita, video YouTube, dokumen PDF/TXT, atau ide bebas",
+        "47 gaya template visual, ganti gaya 1 klik tanpa render ulang",
+        "Rendering kanvas di browser pengguna: biaya server rendering Rp 0",
+        "Langganan berjenjang + pembayaran Midtrans (QRIS, VA, kartu) dan panel admin",
+      ],
+      tech_stack: ["Next.js 14", "TypeScript", "Tailwind CSS", "Supabase", "Google Gemini", "Midtrans", "HTML5 Canvas", "Remotion"],
+      business_model: "SaaS berlangganan (Free 3x · Starter · Pro · Agency)",
+      links: { live: "https://contentlab.web.id/" },
+      assets: {
+        cover: "assets/img/contentlab/landing.jpg",
+        collage: "assets/img/thumbs/contentlab.jpg?v=5",
+        gallery: ["assets/img/contentlab/landing.jpg", "assets/img/contentlab/templates-grid.jpg"],
+      },
+    },
+    {
+      id: "imagio",
+      name: "IMAGIO",
+      version: "1.0",
+      category: "ai_saas",
+      featured: true,
+      status: "Live",
+      year: 2026,
+      accent_color: "#8B5CF6",
+      role: "Creator & Builder",
+      icon: "assets/img/imagio/logo.jpg",
+      tagline: "Turn anything into visuals. Ubah satu foto produk, properti, kendaraan, tempat usaha, atau layanan menjadi materi promosi siap tayang — objek aslinya tetap utuh.",
+      key_features: [
+        "5 kategori penuh: Produk, Properti, Kendaraan, Tempat Usaha, dan Jasa & Event — foto asli tetap utuh",
+        "50+ gaya desain dengan palet warna adaptif otomatis mengikuti foto atau Brand Kit",
+        "6 studio tools lengkap: Logo Maker, Katalog & Menu, Strategi Konten, Rencana Bisnis, Bio Link Toko & Brand Kit",
+        "AI Editor & Assistant, Batch & Campaign Generator, multi-rasio (4:5, 9:16, 16:9) & sistem kredit",
+      ],
+      tech_stack: ["Next.js 16", "TypeScript", "Tailwind CSS v4", "Zustand", "gpt-image-2", "Upstash Redis", "Canvas"],
+      business_model: "SaaS berbasis kredit (Free 10 kredit · Creator · Pro · Business + Top-up)",
+      links: { live: "https://imagio.cloud/" },
+      assets: {
+        cover: "assets/img/imagio/web-hero.jpg",
+        collage: "assets/img/thumbs/imagio.jpg?v=5",
+        gallery: [
+          "assets/img/imagio/web-hero.jpg",
+          "assets/img/imagio/web-categories.jpg",
+          "assets/img/imagio/web-studio-tools.jpg",
+          "assets/img/imagio/web-showcase.jpg",
+          "assets/img/imagio/levitation.jpg",
+          "assets/img/imagio/splash.jpg",
+          "assets/img/imagio/neon-night.jpg",
+          "assets/img/imagio/podium.jpg",
+        ],
+      },
+    },
+    {
+      id: "kekrop",
+      name: "Kekrop",
+      version: "2.0",
+      category: "desktop_tool",
+      featured: true,
+      status: "Production · Lisensi Komersial",
+      year: 2026,
+      accent_color: "#2585FF",
+      role: "Creator & Builder",
+      icon: "assets/img/kekrop/01_kekrop_icon.svg",
+      tagline: "Studio AI cutout & hair matting 100% offline. Potong background ratusan foto tanpa menurunkan kualitas cetak 300 DPI.",
+      key_features: [
+        "Dual-AI Hair Matting offline (U2Net + MODNet + RGB Guided Filter)",
+        "100% Lossless RGB: tanpa downscale, ICC profile & 300 DPI tetap utuh",
+        "6 mode pro: Full Crop, Paper-Cut Zine, Torn Paper, Bottom Fade, Selective BG, Custom Crop",
+        "Lisensi Ed25519 + HWID Lock dan modul terenkripsi AES-256-GCM",
+      ],
+      tech_stack: ["Python 3.11", "PySide6 (Qt6)", "ONNX Runtime", "U2Net + MODNet", "NumPy / SciPy", "Ed25519 & AES-256-GCM"],
+      business_model: "Lisensi komersial (Demo 7 hari · PRO Tahunan · PRO Permanen per PC)",
+      links: { demo_request: "#kontak" },
+      assets: {
+        cover: "assets/img/kekrop/03_hero_split_before_after.png",
+        collage: "assets/img/thumbs/kekrop-cover.jpg?v=1",
+        gallery: [
+          "assets/img/kekrop/03_hero_split_before_after.png",
+          "assets/img/kekrop/05_dual_ai_hair_matting.png",
+          "assets/img/kekrop/08_creative_modes_showcase.jpg",
+          "assets/img/kekrop/09_hair_detail_zoom.jpg",
+        ],
+      },
+    },
+    {
+      id: "astroedu",
+      name: "AstroEdu",
+      version: "1.0",
+      category: "web_app",
+      featured: false,
+      status: "Live · Open Source",
+      year: 2026,
+      accent_color: "#38BDF8",
+      role: "Creator & Builder",
+      tagline: "Observatorium tata surya 3D interaktif: dari kokpit roket, warp drive, sampai ensiklopedia planet 9 tab dan AI tutor.",
+      key_features: [
+        "Observatorium 3D dengan data orbit NASA/IAU",
+        "Modal planet 9 tab: X-ray interior, lab gravitasi, LKPD",
+        "AstroBot (Gemini), kuis & sertifikat, suara sintetis Web Audio",
+      ],
+      tech_stack: ["Next.js 16", "React 19", "Three.js", "Web Audio API", "Gemini"],
+      business_model: "Open source (MIT) untuk pendidikan",
+      links: { live: "https://astro-edu-zeta.vercel.app", repo: "https://github.com/Ram-id/astro-edu" },
+      assets: {
+        cover: "assets/img/astroedu/cockpit.jpg",
+        collage: "assets/img/thumbs/astroedu-cover.jpg?v=1",
+        gallery: [
+          "assets/img/astroedu/cockpit.jpg",
+          "assets/img/astroedu/mission-control.jpg",
+          "assets/img/astroedu/overview-sains.jpg",
+          "assets/img/astroedu/xray-cutaway.jpg",
+          "assets/img/astroedu/space-quiz.jpg",
+        ],
+      },
+    },
+    {
+      id: "inkly",
+      name: "Inkly",
+      version: "1.0",
+      category: "web_app",
+      featured: false,
+      status: "Live · PWA",
+      year: 2026,
+      accent_color: "#D63A79",
+      role: "Creator & Builder",
+      icon: "assets/img/inkly/icon.png",
+      tagline: "Jurnal pribadi terenkripsi end-to-end. Hanya pemiliknya yang bisa membaca; server cuma melihat data acak.",
+      key_features: [
+        "Enkripsi di perangkat + 24 kata recovery key & PIN",
+        "Scrapbook: stiker, polaroid, washi tape, tulisan tangan",
+        "Kalender mood, statistik, sinkronisasi & backup terenkripsi",
+      ],
+      tech_stack: ["Preact", "TypeScript", "Vite", "Web Crypto", "IndexedDB", "Supabase", "PWA"],
+      business_model: "Aplikasi gratis",
+      links: { live: "https://ram-id.github.io/inkly/", repo: "https://github.com/Ram-id/inkly" },
+      assets: { cover: "assets/img/inkly/cover.jpg", collage: "assets/img/thumbs/inkly-cover.jpg?v=1", gallery: ["assets/img/inkly/cover.jpg"] },
+    },
+    {
+      id: "kado",
+      name: "Kado Digital",
+      version: "1.0",
+      category: "web_app",
+      featured: false,
+      status: "Open Source",
+      year: 2026,
+      accent_color: "#BE185D",
+      role: "Creator & Builder",
+      tagline: "Kartu ucapan & kado digital interaktif bergaya Editorial Romance, siap dijual Rp 15.000 per link.",
+      key_features: [
+        "5 template momen: ulang tahun, anniversary, maaf, terima kasih, kejutan",
+        "Paywall QRIS + tautan kado unik & kartu QR siap kirim",
+        "Data kado di-encode ke URL: tanpa biaya database",
+      ],
+      tech_stack: ["React 19", "TypeScript", "Tailwind CSS", "Vite", "Framer Motion"],
+      business_model: "Pay-to-share Rp 15.000 per link",
+      links: { repo: "https://github.com/Ram-id/birthday-template" },
+      assets: { cover: "assets/img/kado/cake.jpg", collage: "assets/img/thumbs/kado-cover.jpg?v=1", gallery: ["assets/img/kado/cake.jpg", "assets/img/kado/giftbox.jpg"] },
+    },
+  ],
+
+  // 5 Kategori Recap Desain yang dikemas editorial & studio mockup
+  design_sections: [
+    {
+      id: "packaging",
+      label: "Packaging & Produk",
+      kind: "brands",
+      brands: [
+        {
+          name: "Nyaman Kurma",
+          tag: "Kaleng Kotak 1 kg & Kaleng Tin 500 gr",
+          desc: "Dua seri kemasan kurma Ajwa premium: kaleng kotak metalik 1 kg dan kaleng tin silinder 500 gr, lengkap dengan mockup 3D & artwork siap cetak.",
+          swatches: ["#143220", "#D4AF37", "#F3EEE2"],
+          rows: [
+            [
+              { src: "assets/img/desain/v2/mock_nyaman_kurma_1kg.jpg", title: "Nyaman Kurma 1 kg — Kaleng Kotak (3D Mockup)", ar: 1.333, badge: "1 kg · Kotak" },
+              { src: "assets/img/desain/v2/mock_nyaman_kurma_500g.jpg", title: "Nyaman Kurma 500 gr — Kaleng Tin (3D Mockup)", ar: 1.333, badge: "500 gr · Tin" },
+            ],
+            [
+              { src: "assets/img/desain/v2/nk_lid.jpg", title: "Nyaman Kurma 1 kg — Desain Tutup", ar: 1.221 },
+              { src: "assets/img/desain/v2/studio/nk_real_product.jpg", title: "Nyaman Kurma 1 kg — Foto Produk Kaleng", ar: 1.463 },
+            ],
+            [
+              { src: "assets/img/desain/v2/nk_wrap.jpg", title: "Nyaman Kurma 500 gr — Desain Label Wrap", ar: 2.821 },
+            ],
+          ],
+        },
+        {
+          name: "Suki Chiffon",
+          tag: "Kemasan Box Bakery & Dieline",
+          desc: "Desain kemasan boks roti chiffon lokal dalam dua varian warna cerah, lengkap dengan mockup 3D dan pola dieline lipat siap produksi.",
+          swatches: ["#F8B500", "#0C7B4E", "#5A3516"],
+          rows: [
+            [
+              { src: "assets/img/desain/v2/mock_suki_yellow.jpg", title: "Suki Chiffon — 3D Mockup Varian Kuning", ar: 1.333, badge: "3D Mockup" },
+              { src: "assets/img/desain/v2/mock_suki_green.jpg", title: "Suki Chiffon — 3D Mockup Varian Hijau", ar: 1.333, badge: "3D Mockup" },
+            ],
+            [
+              { src: "assets/img/desain/v2/sc_yellow.jpg", title: "Suki Chiffon — Artwork Varian Kuning", ar: 1.0 },
+              { src: "assets/img/desain/v2/sc_green.jpg", title: "Suki Chiffon — Artwork Varian Hijau", ar: 1.0 },
+            ],
+            [
+              { src: "assets/img/desain/v2/studio/sc_dieline_sheet.jpg", title: "Suki Chiffon — Print Spec & Pola Dieline Box", ar: 2.286 },
+            ],
+          ],
+        },
+      ],
+    },
+    {
+      id: "branding",
+      label: "Branding & Apparel",
+      kind: "brands",
+      brands: [
+        {
+          name: "Ester Streetwear",
+          tag: "Brand Identity & Lookbook",
+          desc: "Brand streetwear lokal dengan pendekatan editorial: hangtag identitas utama, seri kampanye pre-order, dan foto katalog kaos serta totebag.",
+          swatches: ["#0D0E12", "#1B3D8F", "#DFC3A6", "#F4F1EA"],
+          rows: [
+            [
+              { src: "assets/img/desain/v2/studio/ester_brand_card.jpg", title: "Ester — Hangtag & Brand Mark", ar: 0.818, badge: "Hangtag" },
+              { src: "assets/img/desain/v2/studio/ester_preorders_duo.jpg", full: "assets/img/desain/v2/ester_ai.jpg", title: "Ester — Kampanye Pre-Order “Ai Dominates!” & “Ice Cream”", ar: 1.556, badge: "Campaign Duo" },
+            ],
+            [
+              { src: "assets/img/desain/v2/ester_white.jpg", title: "Ester — White T-Shirt Lookbook", ar: 0.997 },
+              { src: "assets/img/desain/v2/ester_blue.jpg", title: "Ester — Royal Blue T-Shirt Lookbook", ar: 0.997 },
+              { src: "assets/img/desain/v2/ester_tote.jpg", title: "Ester — White Bone Totebag Lookbook", ar: 0.991 },
+            ],
+          ],
+        },
+        {
+          name: "Diamond Wear",
+          tag: "Monochrome Apparel & Merch System",
+          desc: "Sistem identitas monokrom yang konsisten dari monogram utama hingga penerapan pada jaket, topi, paper bag, kalender, dan poster.",
+          swatches: ["#111216", "#EAE8E4", "#FFFFFF"],
+          rows: [
+            [
+              { src: "assets/img/desain/v2/studio/dw_brand_mark.jpg", title: "Diamond Wear — Monogram Utama", ar: 1.333, badge: "Monogram" },
+              { src: "assets/img/desain/v2/dw_jacket.jpg", title: "Diamond Wear — Jaket", ar: 1.0 },
+              { src: "assets/img/desain/v2/dw_bag.jpg", title: "Diamond Wear — Paper Bag & Kalender", ar: 1.721 },
+            ],
+            [
+              { src: "assets/img/desain/v2/dw_cap.jpg", title: "Diamond Wear — Topi", ar: 1.528 },
+              { src: "assets/img/desain/v2/dw_poster.jpg", title: "Diamond Wear — Poster Display", ar: 1.856 },
+            ],
+          ],
+        },
+        {
+          name: "Koleksi Desain Kaos",
+          tag: "Apparel Studio Lookbook",
+          desc: "Desain grafis sablon kaos siap produksi untuk kegiatan kampus, sains kreatif, dan edisi khusus komunitas — dikemas dalam satu arah foto studio.",
+          swatches: ["#111216", "#E6B956", "#FFFFFF"],
+          wide: true,
+          rows: [
+            [
+              { src: "assets/img/desain/v2/studio/tee_ainstein_studio.jpg", title: "Kaos “Ai-nstein” — 24s Combed White + Print Detail", ar: 0.634 },
+              { src: "assets/img/desain/v2/studio/tee_abdidaya_studio.jpg", title: "Kaos Abdidaya 2023 — Front & Back Studio", ar: 1.674 },
+              { src: "assets/img/desain/v2/studio/tee_ester_studio.jpg", title: "Kaos Ester “Noble Gases” — Front & Back Studio", ar: 1.674 },
+            ],
+          ],
+        },
+      ],
+    },
+    {
+      id: "komersial",
+      label: "Komersial & Imaging",
+      kind: "commercial_showcase",
+      heroes: [
+        {
+          src: "assets/img/desain/v2/studio/frame_eid_adha.jpg",
+          full: "assets/img/desain/v2/pb_eid_adha.jpg",
+          tag: "Digital Imaging · Exhibition Print",
+          title: "Happy Eid Al Adha 1447 H",
+          sub: "Photo manipulation & key visual perayaan Idul Adha dengan komposisi sinematik",
+        },
+        {
+          src: "assets/img/desain/v2/studio/phone_janjijiwa.jpg",
+          full: "assets/img/desain/v2/pb_janjijiwa.jpg",
+          tag: "Commercial Ad · 9:16 Story Mockup",
+          title: "Promo Kopi “Janji Jiwa”",
+          sub: "Iklan produk minuman vertikal dengan efek splash & studio lighting hangat",
+        },
+      ],
+      campaign: {
+        src: "assets/img/desain/v2/studio/campaign_bloom_glow.jpg",
+        tag: "4-Piece Beauty Campaign Kit",
+        title: "Bloom & Glow — Print & Story Suite",
+        desc: "Rangkaian visual promosi terpadu untuk brand kecantikan lokal: Flyer layanan, Price List paket, serta konten Instagram Story Opening Hours & Before–After.",
+        pieces: [
+          { src: "assets/img/desain/v2/pb_bloom_flyer.jpg", title: "Bloom & Glow — Flyer Layanan" },
+          { src: "assets/img/desain/v2/pb_pricelist.jpg", title: "Bloom & Glow — Price List Paket" },
+          { src: "assets/img/desain/v2/pb_bloom_hours.jpg", title: "Bloom & Glow — IG Story Opening Hours" },
+          { src: "assets/img/desain/v2/pb_bloom_ba.jpg", title: "Bloom & Glow — IG Story Before & After" },
+        ],
+      },
+    },
+    {
+      id: "logo",
+      label: "Logo",
+      kind: "logo",
+      items: [
+        { src: "assets/img/desain/v2/logo_clean_lustrum.png", title: "Lustrum XII SMAN 1 Sleman", badge: "Juara 1" },
+        { src: "assets/img/desain/v2/logo_clean_diamond.png", title: "Diamond Wear" },
+        { src: "assets/img/desain/v2/logo_clean_ester.png", title: "Ester Streetwear" },
+        { src: "assets/img/desain/v2/logo_clean_poskim.png", title: "Pekan Olahraga & Seni Kimia" },
+        { src: "assets/img/desain/v2/logo_clean_ramsign.png", title: "Ramsign" },
+        { src: "assets/img/desain/v2/logo_clean_psikologi.png", title: "30th Psikologi UII" },
+        { src: "assets/img/desain/v2/logo_clean_lustrum2.png?v=2", title: "Lustrum XII SMAN 1 Sleman (Alternatif)" },
+      ],
+    },
+    {
+      id: "sosmed",
+      label: "Sosmed & Publikasi",
+      kind: "sosmed_pub",
+      feeds: [
+        { src: "assets/img/desain/v2/sm_bloom.jpg", title: "Bloom & Glow", handle: "@beautybloom_glow", accent: "#2B3A67", ar: 0.996 },
+        { src: "assets/img/desain/v2/sm_cec.jpg", title: "Chemistry Competition", handle: "@cec_uny", accent: "#9B6BB0", ar: 0.998 },
+        { src: "assets/img/desain/v2/sm_tasyakuran.jpg", title: "Tasyakuran", handle: "@tasyakurankimiauny", accent: "#8C5A2B", ar: 1.0 },
+        { src: "assets/img/desain/v2/sm_poskim.jpg", title: "Pekan Olahraga Kimia", handle: "@poskim2024", accent: "#2764A6", ar: 0.998 },
+        { src: "assets/img/desain/v2/studio/feed_pemilwa_square.jpg", full: "assets/img/desain/v2/sm_pemilwa.jpg", title: "Pemilwa FMIPA UNY", handle: "@pemilwafmipauny", accent: "#164272", ar: 1.0 },
+        { src: "assets/img/desain/v2/sm_semnas.jpg", title: "Seminar Nasional Kimia", handle: "@semnaskimiauny_", accent: "#D99B26", ar: 0.998 },
+      ],
+      books: [
+        { src: "assets/img/desain/v2/studio/book_hanoman.jpg", full: "assets/img/desain/v2/pb_buletin.jpg", title: "Buletin al-Chemist — Hanoman", tag: "Majalah & Buletin · 3D Mockup" },
+        { src: "assets/img/desain/v2/studio/book_guidebook.jpg", full: "assets/img/desain/v2/pb_guidebook.jpg", title: "Guide Book Seminar Nasional Kimia 2022", tag: "Buku Panduan · 3D Mockup" },
+        { src: "assets/img/desain/v2/studio/book_pedoman.jpg", full: "assets/img/desain/v2/pb_pedoman.jpg", title: "Pedoman Rintisan Kampung Iklim", tag: "Buku Pedoman PPKO · 3D Mockup" },
+      ],
+      posters: [
+        [
+          { src: "assets/img/desain/v2/pb_semnas21.jpg", title: "Seminar Nasional Kimia UNY 2021", ar: 0.699 },
+          { src: "assets/img/desain/v2/pb_raker.jpg", title: "Rapat Kerja II Himaki 2022", ar: 0.657 },
+          { src: "assets/img/desain/v2/pb_pemilwa.jpg", title: "Uji Publik Pemilwa FMIPA 2021", ar: 0.723 },
+          { src: "assets/img/desain/v2/pb_onthespot.jpg", title: "OnTheSpot — Buletin al-Chemist", ar: 0.659 },
+        ],
+        [
+          { src: "assets/img/desain/v2/pb_bukber.jpg", title: "Call for Bukber", ar: 0.657 },
+          { src: "assets/img/desain/v2/pb_forum.jpg", title: "Forum Aspirasi Jurdik Kimia 2022", ar: 0.671 },
+          { src: "assets/img/desain/v2/pb_semnas22.jpg", title: "Seminar Nasional & Workshop Kurikulum Merdeka", ar: 0.699 },
+          { src: "assets/img/desain/v2/pb_nacf.jpg", title: "Open Recruitment Panitia NaCF 2022", ar: 0.699 },
+        ],
+      ],
+    },
+  ],
+};

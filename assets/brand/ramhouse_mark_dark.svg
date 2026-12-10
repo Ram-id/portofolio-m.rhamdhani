@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 01. Top-left: Quarter-circle sweep (Creative Vision) -->
+  <path d="M 244 104 L 244 244 L 104 244 A 140 140 0 0 1 244 104 Z" fill="#F8FAFC"/>
+  <!-- 02. Top-right: Sphere (Living Web & Tools Products) -->
+  <circle cx="338" cy="174" r="70" fill="#E6B956"/>
+  <!-- 03. Bottom-left: Monolith Square (Engineering & Precision) -->
+  <rect x="104" y="268" width="140" height="140" rx="14" fill="#F8FAFC"/>
+  <!-- 04. Bottom-right: Portal Arch (Open Door to Clients & Collaboration) -->
+  <path d="M 268 408 L 268 338 A 70 70 0 0 1 408 338 L 408 408 Z" fill="#F8FAFC"/>
+</svg>

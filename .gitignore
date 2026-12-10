@@ -1,0 +1,27 @@
+# Local tool metadata & PDF export deliverables (kept locally, excluded from static web deploy)
+.claude/
+*.pdf
+portfolio-pdf.html
+linkedin-carousel.html
+.DS_Store
+Thumbs.db
+
+# Unused local drafts & PDF-only assets
+assets/img/foto-cutout.png
+assets/img/foto-rhamdhani.png
+assets/img/foto-vector-line.png
+assets/img/desain/v2/ap_shirt_*.jpg
+assets/img/desain/v2/dw_logo.jpg
+assets/img/desain/v2/ester_logo.jpg
+assets/img/desain/v2/ester_icecream.jpg
+assets/img/desain/v2/lg_*.jpg
+assets/img/desain/v2/mock_nyaman_kurma.jpg
+assets/img/desain/v2/nk_tin.jpg
+assets/img/desain/v2/sc_dieline.jpg
+assets/img/desain/v2/studio/poster_gallery_*.jpg
+assets/img/desain/v2/studio/*_45.jpg
+assets/img/thumbs/*-editorial.jpg
+assets/img/thumbs/astroedu.jpg
+assets/img/thumbs/inkly.jpg
+assets/img/thumbs/kado.jpg
+assets/img/thumbs/kekrop.jpg

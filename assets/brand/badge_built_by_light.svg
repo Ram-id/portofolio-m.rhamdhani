@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 96" width="396" height="96">
+  <rect x="2" y="2" width="392" height="92" rx="46" fill="#F8F7F4" stroke="#DCD7CC" stroke-width="2"/>
+  <g transform="translate(24, 14) scale(0.1328125)">
+    <path d="M 244 104 L 244 244 L 104 244 A 140 140 0 0 1 244 104 Z" fill="#12141C"/>
+    <circle cx="338" cy="174" r="70" fill="#C48F29"/>
+    <rect x="104" y="268" width="140" height="140" rx="14" fill="#12141C"/>
+    <path d="M 268 408 L 268 338 A 70 70 0 0 1 408 338 L 408 408 Z" fill="#12141C"/>
+  </g>
+  <text x="104" y="42" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.5" fill="#64748B">BUILT BY</text>
+  <text x="104" y="68" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#12141C">RAM HOUSE <tspan fill="#C48F29">STUDIO</tspan></text>
+</svg>

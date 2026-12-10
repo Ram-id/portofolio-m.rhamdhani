@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Rhamdhani — Portfolio</title>
+  <meta name="description" content="Portofolio Muhammad Rhamdhani. Proyek web app, desktop tools, eksplorasi AI, desain grafis, packaging, dan editing foto dari Yogyakarta." />
+  <meta name="author" content="Muhammad Rhamdhani" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ram-id.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ram-id.github.io/" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Ram House Studio" />
+  <meta property="og:title" content="Muhammad Rhamdhani — Portfolio" />
+  <meta property="og:description" content="Learning by making. Proyek web app, desktop tools, eksplorasi AI &amp; desain grafis dari Yogyakarta." />
+  <meta property="og:image" content="https://ram-id.github.io/assets/brand/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Muhammad Rhamdhani — Learning by making." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muhammad Rhamdhani — Portfolio" />
+  <meta name="twitter:description" content="Web app, desktop tools, eksplorasi AI, packaging &amp; desain grafis dari Yogyakarta." />
+  <meta name="twitter:image" content="https://ram-id.github.io/assets/brand/og-cover.jpg" />
+  <meta name="theme-color" content="#F7F5F0" />
+  <link rel="preload" as="image" href="assets/img/foto-cutout-bw.png?v=ai2" fetchpriority="high" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Rhamdhani",
+    "url": "https://ram-id.github.io/",
+    "image": "https://ram-id.github.io/assets/brand/og-cover.jpg",
+    "jobTitle": ["QC Layout & Design", "Independent Digital Builder"],
+    "worksFor": [
+      { "@type": "Organization", "name": "CV Abankirenk" },
+      { "@type": "Organization", "name": "Ram House Studio" }
+    ],
+    "address": { "@type": "PostalAddress", "addressLocality": "Yogyakarta", "addressCountry": "ID" },
+    "alumniOf": "Universitas Negeri Yogyakarta",
+    "email": "mailto:muhrhamd@gmail.com",
+    "sameAs": ["https://www.linkedin.com/in/muhammad-rhamdhani", "https://github.com/Ram-id"],
+    "knowsAbout": ["Web App", "AI", "Desktop Tools", "Packaging Design", "Brand Identity", "Digital Imaging"]
+  }
+  </script>
+  <link rel="icon" href="assets/brand/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="assets/brand/ramhouse_mark_dark.svg" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&family=Azeret+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=38" />
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGASI FLOATING ADAPTIF (Terang di paper, Gelap di velvet dark) ===== -->
+  <header class="nav" id="nav">
+    <a href="#beranda" class="nav__brand" aria-label="Muhammad Rhamdhani — kembali ke atas">
+      <svg class="rh-mark nav__mark" viewBox="0 0 304 304" aria-hidden="true">
+        <path class="q1" d="M140 0V140H0A140 140 0 0 1 140 0Z"/>
+        <circle class="q2" cx="234" cy="70" r="70"/>
+        <rect class="q3" y="164" width="140" height="140" rx="14"/>
+        <path class="q4" d="M164 304V234A70 70 0 0 1 304 234V304Z"/>
+      </svg>
+      <span>Rhamdhani</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#profil">Profil</a>
+      <a href="#studio">Studio</a>
+      <a href="#project">Project</a>
+      <a href="#desain">Desain</a>
+      <a href="#perjalanan">Perjalanan</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <div class="nav__right">
+      <a href="#kontak" class="pill pill--ink nav__cta">Hubungi
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+      <button class="nav__burger" id="burger" aria-label="Buka menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================== -->
+    <!-- CHAPTER 00 · HERO (Mindly Editorial — Full Silk Paper)-->
+    <!-- ===================================================== -->
+    <section class="hero" id="beranda" data-theme="light">
+      <div class="hero__inner">
+        <div class="hero__head">
+          <p class="hero__kicker mono"><i></i>Terbuka untuk kolaborasi · Yogyakarta <time id="clock">--.--</time> WIB</p>
+          <h1 class="hero__title" lang="en">
+            <span class="hero__line">Learning</span>
+            <span class="hero__line"><em>by making.</em></span>
+          </h1>
+          <p class="hero__sub">
+            Saya <b>Muhammad Rhamdhani</b> — membangun web app, desktop tools, eksperimen AI,
+            desain packaging, dan visual komersial dari ide sederhana sampai siap dipakai.
+          </p>
+          <div class="hero__cta">
+            <a href="#project" class="pill pill--ink pill--lg">Lihat karya
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#profil" class="pill pill--paper pill--lg">Kenalan dulu</a>
+          </div>
+        </div>
+
+        <!-- Garis halus lengkung penghubung kartu melayang ke cincin orbit (Mindly vibe) -->
+        <svg class="hero__threads" viewBox="0 0 1360 560" fill="none" aria-hidden="true" preserveAspectRatio="none">
+          <path d="M 195 160 C 205 280, 320 355, 475 345" stroke="rgba(17,18,22,0.14)" stroke-width="1.2" />
+          <path d="M 1165 215 C 1150 325, 1025 380, 885 350" stroke="rgba(17,18,22,0.14)" stroke-width="1.2" />
+        </svg>
+
+        <!-- Panggung Foto B&W + Cincin 3D -->
+        <div class="stage" aria-hidden="true">
+          <!-- Gerbang Ram House: foto berdiri di "pintu" monogram -->
+          <span class="stage__arch"></span>
+          <div class="stage__scene">
+            <img class="stage__photo" src="assets/img/foto-cutout-bw.png?v=ai2" alt="" width="1099" height="1029" fetchpriority="high" decoding="async" />
+            <div class="ring" id="ring"></div>
+          </div>
+          <div class="stage__fade"></div>
+        </div>
+
+        <!-- Catatan Kaca Melayang Lembut (tanpa kotak keras) -->
+        <div class="float float--left" data-parallax="0.025">
+          <span class="float__icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg></span>
+          <b>Dari ide jadi karya nyata.</b>
+          <span>Riset, desain, bangun bersama AI, lalu rilis.</span>
+        </div>
+
+        <div class="float float--right" data-parallax="-0.025">
+          <span class="float__stack">
+            <img src="assets/img/contentlab/logo.jpg" alt="" />
+            <img src="assets/img/imagio/logo.jpg" alt="" />
+            <img src="assets/img/kekrop/01_kekrop_icon.svg" alt="" />
+            <img src="assets/img/inkly/icon.png" alt="" />
+            <i>+2</i>
+          </span>
+          <b><em>Live,</em> siap dicoba langsung.</b>
+          <span>Aplikasi berjalan langsung di browser Anda.</span>
+        </div>
+
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs><path id="sealPath" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0" /></defs>
+            <text><textPath href="#sealPath" textLength="274" lengthAdjust="spacing">PORTFOLIO · MUHAMMAD RHAMDHANI · </textPath></text>
+          </svg>
+          <span class="seal__dot"></span>
+        </div>
+
+        <!-- Tanda potong cetak (proof sheet) di empat sudut -->
+        <span class="crop crop--tl" aria-hidden="true"></span>
+        <span class="crop crop--tr" aria-hidden="true"></span>
+        <span class="crop crop--bl" aria-hidden="true"></span>
+        <span class="crop crop--br" aria-hidden="true"></span>
+
+        <div class="hero__foot hero__foot--left">
+          <span class="rule"></span>
+          <p>Membangun <b>6 proyek digital</b><br />secara mandiri.</p>
+          <span class="float__stack float__stack--sm">
+            <img src="assets/img/contentlab/logo.jpg" alt="" />
+            <img src="assets/img/imagio/logo.jpg" alt="" />
+            <img src="assets/img/astroedu/cockpit.jpg" alt="" />
+            <img src="assets/img/inkly/icon.png" alt="" />
+            <i>+</i>
+          </span>
+        </div>
+        <div class="hero__foot hero__foot--right">
+          <span class="spark" aria-hidden="true"><i class="g g--q1"></i><i class="g g--q2"></i><i class="g g--q3"></i><i class="g g--q4"></i></span>
+          <p><span class="rule"></span>Kerja manual berkurang.<br />Karya bertambah.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- KINETIC RIBBON (Transisi halus ala Cine+Daily)        -->
+    <!-- ===================================================== -->
+    <div class="ribbon" data-theme="dark" aria-hidden="true">
+      <div class="ribbon__track">
+        <span>CONTENTLAB AI STUDIO</span><i class="g g--q1"></i>
+        <span>IMAGIO.CLOUD</span><i class="g g--q2"></i>
+        <span>PACKAGING 3D</span><i class="g g--q3"></i>
+        <span>RAM HOUSE STUDIO</span><i class="g g--q4"></i>
+        <span>DIGITAL IMAGING</span><i class="g g--q1"></i>
+        <span>INDEPENDENT BUILDER</span><i class="g g--q2"></i>
+        <span>CONTENTLAB AI STUDIO</span><i class="g g--q3"></i>
+        <span>IMAGIO.CLOUD</span><i class="g g--q4"></i>
+        <span>PACKAGING 3D</span><i class="g g--q1"></i>
+        <span>RAM HOUSE STUDIO</span><i class="g g--q2"></i>
+        <span>DIGITAL IMAGING</span><i class="g g--q3"></i>
+        <span>INDEPENDENT BUILDER</span><i class="g g--q4"></i>
+      </div>
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- CHAPTER 01 · PROFIL (Velvet Dark + Cursor Spotlight)  -->
+    <!-- Borderless ala Yudha + Circular Dials ala Cine+Daily  -->
+    <!-- ===================================================== -->
+    <section class="band band--dark spotlight-zone sec reveal" id="profil" data-theme="dark">
+      <div class="spotlight" aria-hidden="true"></div>
+      <div class="band__inner">
+        <div class="profil-head">
+          <div>
+            <p class="eyebrow mono"><span class="qmark" data-q="1"></span>01 / Profil · Atap</p>
+            <h2 class="h-huge">Sedikit<br /><em>tentang saya.</em></h2>
+          </div>
+
+          <div class="profil-intro">
+            <p class="about-lg">
+              Saya suka bereksperimen membangun tools produktivitas, aplikasi web, dan otomasi kreatif.
+              Latar saya mahasiswa <b>Kimia Universitas Negeri Yogyakarta</b>, pernah magang di laboratorium,
+              aktif di <b>desain grafis, fotografi, editing foto &amp; video, dan jurnalistik</b>, lalu dipercaya mengelola tim
+              <b>e-commerce</b> di 91 Capitols.
+            </p>
+            <p class="about-sm">
+              Sekarang saya memadukan kepekaan visual dari dunia desain dengan bantuan AI untuk mewujudkan ide menjadi alat digital yang benar-benar bisa dipakai sehari-hari.
+            </p>
+          </div>
+        </div>
+
+        <div class="profil-body">
+          <div class="profil-story">
+            <!-- Circular Metric Dials (Cine+Daily inspired — bebas kotak!) -->
+            <div class="dials" aria-label="Ringkasan angka">
+              <div class="dial dial--q1">
+                <strong data-count="6">6</strong>
+                <span class="mono">Proyek Digital</span>
+              </div>
+              <div class="dial dial--q2">
+                <strong data-count="4">4</strong>
+                <span class="mono">Aplikasi Live</span>
+              </div>
+              <div class="dial dial--q3">
+                <strong data-count="2">2</strong>
+                <span class="mono">Juara Kreatif</span>
+              </div>
+              <div class="dial dial--q4">
+                <strong data-count="2">2</strong>
+                <span class="mono">Tahun E-Com</span>
+              </div>
+            </div>
+
+            <!-- Borderless 2-kolom Pendidikan & Pengalaman langsung di atas ruang gelap -->
+            <div class="ledger-2">
+              <div>
+                <h3 class="h-cap mono">Pendidikan</h3>
+                <ul class="clean-list">
+                  <li>
+                    <span class="mono">2020 — sekarang</span>
+                    <b>Universitas Negeri Yogyakarta</b>
+                    <em>S1 Kimia</em>
+                  </li>
+                  <li>
+                    <span class="mono">2017 — 2020</span>
+                    <b>SMA Negeri 1 Sleman</b>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="h-cap mono">Pengalaman Utama</h3>
+                <ul class="clean-list">
+                  <li>
+                    <span class="mono">Sekarang</span>
+                    <b>QC Layout &amp; Design</b>
+                    <em>CV Abankirenk</em>
+                  </li>
+                  <li>
+                    <span class="mono">2026 — sekarang</span>
+                    <b>Independent Digital Builder</b>
+                    <em>Proyek Mandiri &amp; Eksplorasi AI</em>
+                  </li>
+                  <li>
+                    <span class="mono">2024 — 2025</span>
+                    <b>Staff → Manager E-commerce</b>
+                    <em>91 Capitols</em>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="profil-tools">
+            <h3 class="h-cap mono">Software &amp; AI Tools</h3>
+            <p class="tools-note">Ekosistem kreatif &amp; AI yang sehari-hari saya pakai untuk riset, desain, produksi visual, dan membangun aplikasi.</p>
+            <ul class="apps apps--float">
+              <li class="app--logo" data-label="Antigravity" title="Antigravity" style="--bg:#F8FAFC"><img src="assets/icons/antigravity.svg" alt="Antigravity" /></li>
+              <li class="app--logo" data-label="Claude" title="Claude" style="--bg:#1E1815"><img src="assets/icons/claude.svg" alt="Claude" /></li>
+              <li class="app--logo app--full" data-label="Hermes" title="Hermes" style="--bg:#FFFFFF"><img src="assets/icons/hermes.svg" alt="Hermes" /></li>
+              <li class="app--logo" data-label="Muse" title="Muse" style="--bg:#FFFFFF"><img src="assets/icons/muse.svg" alt="Muse" /></li>
+              <li class="app--logo" data-label="ChatGPT" title="ChatGPT" style="--bg:#10A37F"><img src="assets/icons/chatgpt.svg" alt="ChatGPT" /></li>
+              <li class="app--adobe" data-label="Photoshop" title="Adobe Photoshop" style="--bg:#001E36;--fg:#31A8FF">Ps</li>
+              <li class="app--adobe" data-label="Illustrator" title="Adobe Illustrator" style="--bg:#330000;--fg:#FF9A00">Ai</li>
+              <li class="app--adobe" data-label="InDesign" title="Adobe InDesign" style="--bg:#49021F;--fg:#FF3366">Id</li>
+              <li class="app--logo" data-label="Canva" title="Canva" style="--bg:#FFFFFF"><img src="assets/icons/canva.svg" alt="Canva" /></li>
+              <li class="app--logo" data-label="VSCO" title="VSCO" style="--bg:#0D0D0D"><img src="assets/icons/vsco.svg" alt="VSCO" /></li>
+              <li class="app--logo" data-label="Picsart" title="Picsart" style="--bg:linear-gradient(135deg,#00C2FF 0%,#8B2CF5 52%,#FF2E93 100%)"><img src="assets/icons/picsart.svg" alt="Picsart" /></li>
+              <li class="app--logo" data-label="CapCut" title="CapCut" style="--bg:#FFFFFF"><img src="assets/icons/capcut.svg" alt="CapCut" /></li>
+              <li class="app--logo app--full" data-label="Filmora" title="Wondershare Filmora" style="--bg:#0C1628"><img src="assets/icons/filmora.svg" alt="Filmora" /></li>
+              <li class="app--logo" data-label="OBS Studio" title="OBS Studio" style="--bg:#1B1E28"><img src="assets/icons/obs.svg" alt="OBS Studio" /></li>
+            </ul>
+
+            <div class="lang-row">
+              <h3 class="h-cap mono">Fokus Utama</h3>
+              <p class="focus-tags">
+                <span>AI-Assisted Web App</span>
+                <span>Packaging &amp; 3D Mockup</span>
+                <span>Brand Identity &amp; Logo</span>
+                <span>Digital Imaging</span>
+                <span>E-Commerce Growth</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- CHAPTER 01B · RAM HOUSE STUDIO (Hanging 3D Flip Cards)-->
+    <!-- Terinspirasi langsung dari Video 2: kartu gantung     -->
+    <!-- ===================================================== -->
+    <section class="paper-sec sec reveal" id="studio" data-theme="light">
+      <div class="container">
+        <header class="split-head">
+          <div>
+            <p class="eyebrow eyebrow--ink mono"><span class="qmark" data-q="0"></span>Identitas &amp; Filosofi Logo</p>
+            <h2 class="h-editorial">Satu rumah,<br /><em>banyak karya digital.</em></h2>
+          </div>
+          <div class="split-head__side">
+            <div class="rhs-inline">
+              <svg class="rhs-inline__mark" viewBox="104 104 304 304" aria-hidden="true">
+                <path d="M 244 104 L 244 244 L 104 244 A 140 140 0 0 1 244 104 Z" fill="#111216"/>
+                <circle cx="338" cy="174" r="70" fill="#D49E2A"/>
+                <rect x="104" y="268" width="140" height="140" rx="14" fill="#111216"/>
+                <path d="M 268 408 L 268 338 A 70 70 0 0 1 408 338 L 408 408 Z" fill="#111216"/>
+              </svg>
+              <p>
+                <b>Ram House Studio</b> bukan perusahaan besar — melainkan ruang eksplorasi personal tempat seluruh
+                eksperimen web app, tools, AI, dan desain bernaung dalam satu monogram <b>“R”</b> berbentuk rumah.
+              </p>
+            </div>
+            <p class="hang-hint mono">↻ Arahkan kursor atau klik kartu untuk membalik</p>
+          </div>
+        </header>
+
+        <!-- Tali Gantung + 4 Kartu 3D Flip Berayun -->
+        <div class="hanger-stage" id="hangerStage">
+          <svg class="hanger-wire" viewBox="0 0 1200 72" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M 0 10 Q 600 66 1200 10" stroke="rgba(17,18,22,0.22)" stroke-width="1.4" />
+          </svg>
+
+          <div class="hanger-row">
+            <!-- Kartu 01 -->
+            <div class="hanger-slot" style="--tilt:-3.2deg;--drop:16px;--delay:0s">
+              <span class="hanger-pin" aria-hidden="true"></span>
+              <button type="button" class="hcard" aria-label="Filosofi 01 Lengkungan Atap — klik untuk balik kartu">
+                <span class="hcard__inner">
+                  <span class="hcard__face hcard__front">
+                    <span class="hcard__hole" aria-hidden="true"></span>
+                    <span class="hcard__art" style="--tone:linear-gradient(155deg,#EFECE4,#F9F7F2)">
+                      <svg viewBox="104 104 304 304" aria-hidden="true">
+                        <path d="M 244 104 L 244 244 L 104 244 A 140 140 0 0 1 244 104 Z" fill="#D49E2A"/>
+                        <circle cx="338" cy="174" r="70" fill="rgba(17,18,22,.1)"/>
+                        <rect x="104" y="268" width="140" height="140" rx="14" fill="rgba(17,18,22,.1)"/>
+                        <path d="M 268 408 L 268 338 A 70 70 0 0 1 408 338 L 408 408 Z" fill="rgba(17,18,22,.1)"/>
+                      </svg>
+                    </span>
+                    <span class="hcard__meta">
+                      <b>Lengkungan Atap</b>
+                      <small>Visi Kreatif</small>
+                    </span>
+                    <span class="hcard__num mono">01 / 04</span>
+                  </span>
+                  <span class="hcard__face hcard__back hcard__back--1">
+                    <span class="hcard__hole" aria-hidden="true"></span>
+                    <span class="hcard__back-top mono">ELEMEN 01 · ATAP</span>
+                    <strong>Visi Kreatif</strong>
+                    <p>Seperempat lingkaran di kiri atas melambangkan atap yang menaungi setiap ide, riset, dan arah desain dari awal sampai jadi.</p>
+                    <span class="hcard__stamp mono">RAM HOUSE · GRID 2×2</span>
+                  </span>
+                </span>
+              </button>
+            </div>
+
+            <!-- Kartu 02 -->
+            <div class="hanger-slot" style="--tilt:1.8deg;--drop:34px;--delay:.1s">
+              <span class="hanger-pin" aria-hidden="true"></span>
+              <button type="button" class="hcard" aria-label="Filosofi 02 Lingkaran Emas — klik untuk balik kartu">
+                <span class="hcard__inner">
+                  <span class="hcard__face hcard__front">
+                    <span class="hcard__hole" aria-hidden="true"></span>
+                    <span class="hcard__art" style="--tone:linear-gradient(155deg,#F6ECD4,#FBF7EC)">
+                      <svg viewBox="104 104 304 304" aria-hidden="true">
+                        <path d="M 244 104 L 244 244 L 104 244 A 140 140 0 0 1 244 104 Z" fill="rgba(17,18,22,.1)"/>
+                        <circle cx="338" cy="174" r="70" fill="#D49E2A"/>
+                        <rect x="104" y="268" width="140" height="140" rx="14" fill="rgba(17,18,22,.1)"/>
+                        <path d="M 268 408 L 268 338 A 70 70 0 0 1 408 338 L 408 408 Z" fill="rgba(17,18,22,.1)"/>
+                      </svg>
+                    </span>
+                    <span class="hcard__meta">
+                      <b>Lingkaran Emas</b>
+                      <small>Karya yang Hidup</small>
+                    </span>
+                    <span class="hcard__num mono">02 / 04</span>
+                  </span>
+                  <span class="hcard__face hcard__back hcard__back--2">
+                    <span class="hcard__hole" aria-hidden="true"></span>
+                    <span class="hcard__back-top mono">ELEMEN 02 · TITIK EMAS</span>
+                    <strong>Karya yang Hidup</strong>
+                    <p>Titik emas di kanan atas melambangkan energi kreativitas — aplikasi web, tools, dan visual yang terus bertumbuh &amp; bermanfaat.</p>
+                    <span class="hcard__stamp mono">RAM HOUSE · GRID 2×2</span>
+                  </span>
+                </span>
+              </button>
+            </div>
+
+            <!-- Kartu 03 -->
+            <div class="hanger-slot" style="--tilt:-1.9deg;--drop:34px;--delay:.2s">
+              <span class="hanger-pin" aria-hidden="true"></span>
+              <button type="button" class="hcard" aria-label="Filosofi 03 Kotak Monolit — klik untuk balik kartu">
+                <span class="hcard__inner">
+                  <span class="hcard__face hcard__front">
+                    <span class="hcard__hole" aria-hidden="true"></span>
+                    <span class="hcard__art" style="--tone:linear-gradient(155deg,#E7EAF2,#F5F6FA)">
+                      <svg viewBox="104 104 304 304" aria-hidden="true">
+                        <path d="M 244 104 L 244 244 L 104 244 A 140 140 0 0 1 244 104 Z" fill="rgba(17,18,22,.1)"/>
+                        <circle cx="338" cy="174" r="70" fill="rgba(17,18,22,.1)"/>
+                        <rect x="104" y="268" width="140" height="140" rx="14" fill="#111216"/>
+                        <path d="M 268 408 L 268 338 A 70 70 0 0 1 408 338 L 408 408 Z" fill="rgba(17,18,22,.1)"/>
+                      </svg>
+                    </span>
+                    <span class="hcard__meta">
+                      <b>Kotak Monolit</b>
+                      <small>Fondasi &amp; Presisi</small>
+                    </span>
+                    <span class="hcard__num mono">03 / 04</span>
+                  </span>
+                  <span class="hcard__face hcard__back hcard__back--3">
+                    <span class="hcard__hole" aria-hidden="true"></span>
+                    <span class="hcard__back-top mono">ELEMEN 03 · FONDASI</span>
+                    <strong>Fondasi &amp; Presisi</strong>
+                    <p>Bentuk solid di kiri bawah mencerminkan struktur yang rapi, presisi eksekusi, konsistensi detail, dan fungsi yang bisa diandalkan.</p>
+                    <span class="hcard__stamp mono">RAM HOUSE · GRID 2×2</span>
+                  </span>
+                </span>
+              </button>
+            </div>
+
+            <!-- Kartu 04 -->
+            <div class="hanger-slot" style="--tilt:2.8deg;--drop:16px;--delay:.3s">
+              <span class="hanger-pin" aria-hidden="true"></span>
+              <button type="button" class="hcard" aria-label="Filosofi 04 Gerbang Lengkungan — klik untuk balik kartu">
+                <span class="hcard__inner">
+                  <span class="hcard__face hcard__front">
+                    <span class="hcard__hole" aria-hidden="true"></span>
+                    <span class="hcard__art" style="--tone:linear-gradient(155deg,#EFE9F7,#F9F6FC)">
+                      <svg viewBox="104 104 304 304" aria-hidden="true">
+                        <path d="M 244 104 L 244 244 L 104 244 A 140 140 0 0 1 244 104 Z" fill="rgba(17,18,22,.1)"/>
+                        <circle cx="338" cy="174" r="70" fill="rgba(17,18,22,.1)"/>
+                        <rect x="104" y="268" width="140" height="140" rx="14" fill="rgba(17,18,22,.1)"/>
+                        <path d="M 268 408 L 268 338 A 70 70 0 0 1 408 338 L 408 408 Z" fill="#D49E2A"/>
+                      </svg>
+                    </span>
+                    <span class="hcard__meta">
+                      <b>Gerbang Lengkungan</b>
+                      <small>Pintu Terbuka</small>
+                    </span>
+                    <span class="hcard__num mono">04 / 04</span>
+                  </span>
+                  <span class="hcard__face hcard__back hcard__back--4">
+                    <span class="hcard__hole" aria-hidden="true"></span>
+                    <span class="hcard__back-top mono">ELEMEN 04 · GERBANG</span>
+                    <strong>Pintu Terbuka</strong>
+                    <p>Lengkungan pintu di kanan bawah melambangkan keterbukaan untuk belajar hal baru, berbagi pengetahuan, dan berkolaborasi.</p>
+                    <span class="hcard__stamp mono">RAM HOUSE · GRID 2×2</span>
+                  </span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- CHAPTER 02 · RECAP PROJECT 2026 (Editorial Spreads)   -->
+    <!-- Tanpa kotak-kotak: visual lapang & typographic flow   -->
+    <!-- ===================================================== -->
+    <section class="paper-sec paper-sec--rule sec reveal" id="project" data-theme="light">
+      <div class="container">
+        <header class="split-head">
+          <div>
+            <p class="eyebrow eyebrow--ink mono"><span class="qmark" data-q="2"></span>02 / Proyek Digital · Titik Emas</p>
+            <h2 class="h-editorial">Recap <em>project.</em></h2>
+          </div>
+          <p class="split-head__text">
+            ContentLab &amp; IMAGIO di posisi utama, diikuti tools desktop dan aplikasi web interaktif. Klik tampilan mana saja untuk melihat galeri penuh.
+          </p>
+        </header>
+
+        <div class="tabline" id="pfilters" role="tablist" aria-label="Filter kategori proyek"></div>
+        <div class="projects-flow" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- CHAPTER 03 · RECAP DESAIN (Exhibition Gallery Flow)   -->
+    <!-- Borderless wall + Velvet Dark Stage khusus 7 Logo     -->
+    <!-- ===================================================== -->
+    <section class="paper-sec paper-sec--rule sec reveal" id="desain" data-theme="light">
+      <div class="container">
+        <header class="split-head">
+          <div>
+            <p class="eyebrow eyebrow--ink mono"><span class="qmark" data-q="3"></span>03 / Portofolio Visual · Fondasi</p>
+            <h2 class="h-editorial">Recap <em>desain</em></h2>
+          </div>
+          <p class="split-head__text">
+            Packaging 3D, branding &amp; apparel, komersial, logo seragam, hingga publikasi media sosial — disajikan lapang tanpa bingkai kaku.
+          </p>
+        </header>
+
+        <div class="tabline" id="dtabs" role="tablist" aria-label="Kategori desain"></div>
+        <div class="dpanels" id="dpanels"></div>
+
+        <!-- Hairline Awards Strip (tanpa kotak!) -->
+        <div class="awards-line">
+          <div class="awards-line__items">
+            <p><span class="star">★</span><b>Juara 1</b> Lomba Logo Lustrum XII HUT ke-60 SMA N 1 Sleman <em class="mono">2022</em></p>
+            <p><span class="star">★</span><b>Juara 3</b> Lomba Video Kreatif Dies FMIPA UNY <em class="mono">2021</em></p>
+          </div>
+          <ul class="apps apps--sm">
+            <li class="app--adobe" data-label="Illustrator" title="Adobe Illustrator" style="--bg:#330000;--fg:#FF9A00">Ai</li>
+            <li class="app--adobe" data-label="Photoshop" title="Adobe Photoshop" style="--bg:#001E36;--fg:#31A8FF">Ps</li>
+            <li class="app--adobe" data-label="InDesign" title="Adobe InDesign" style="--bg:#49021F;--fg:#FF3366">Id</li>
+            <li class="app--logo" data-label="Canva" title="Canva" style="--bg:#FFFFFF"><img src="assets/icons/canva.svg" alt="Canva" /></li>
+            <li class="app--logo" data-label="VSCO" title="VSCO" style="--bg:#0D0D0D"><img src="assets/icons/vsco.svg" alt="VSCO" /></li>
+            <li class="app--logo" data-label="Picsart" title="Picsart" style="--bg:linear-gradient(135deg,#00C2FF 0%,#8B2CF5 52%,#FF2E93 100%)"><img src="assets/icons/picsart.svg" alt="Picsart" /></li>
+            <li class="app--logo" data-label="CapCut" title="CapCut" style="--bg:#FFFFFF"><img src="assets/icons/capcut.svg" alt="CapCut" /></li>
+            <li class="app--logo app--full" data-label="Filmora" title="Wondershare Filmora" style="--bg:#0C1628"><img src="assets/icons/filmora.svg" alt="Filmora" /></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- CHAPTER 04 · PERJALANAN & KEAHLIAN (Swiss Ledger)     -->
+    <!-- ===================================================== -->
+    <section class="paper-sec paper-sec--rule sec reveal" id="perjalanan" data-theme="light">
+      <div class="container">
+        <header class="split-head">
+          <div>
+            <p class="eyebrow eyebrow--ink mono"><span class="qmark" data-q="4"></span>04 / Rekam Jejak · Gerbang</p>
+            <h2 class="h-editorial">Perjalanan &amp; <em>keahlian</em></h2>
+          </div>
+          <p class="split-head__text">Dari laboratorium kimia, manajemen e-commerce, sampai membangun aplikasi &amp; visual secara mandiri.</p>
+        </header>
+
+        <div class="journey-grid">
+          <ol class="timeline-ledger">
+            <li class="is-now">
+              <span class="tl-yr">Kini</span>
+              <div class="tl-main">
+                <b>QC Layout &amp; Design</b>
+                <em class="mono">CV Abankirenk</em>
+                <p>Memeriksa kualitas layout dan desain sebelum naik produksi: konsistensi tata letak, tipografi, warna, dan resolusi gambar.</p>
+              </div>
+            </li>
+            <li class="is-now">
+              <span class="tl-yr">2026</span>
+              <div class="tl-main">
+                <b>Independent Digital Builder</b>
+                <em class="mono">Proyek Mandiri</em>
+                <p>Membangun ContentLab, IMAGIO, Kekrop, AstroEdu, Inkly, dan Kado Digital secara mandiri dengan bantuan AI.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tl-yr">2025</span>
+              <div class="tl-main">
+                <b>Manager E-commerce</b>
+                <em class="mono">91 Capitols</em>
+                <p>Memimpin tim penjualan online: manajemen produk, strategi promosi, analisis performa, dan visibilitas brand di marketplace.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tl-yr">2024</span>
+              <div class="tl-main">
+                <b>Staff E-commerce</b>
+                <em class="mono">91 Capitols</em>
+                <p>Mengelola produk, stok, dan promosi marketplace bersama tim gudang dan marketing.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tl-yr">2023</span>
+              <div class="tl-main">
+                <b>Laboratory Intern</b>
+                <em class="mono">Dinas Pertanian dan Pangan DIY</em>
+                <p>Memantau pasar Kota Yogyakarta mingguan dan menguji sampel pangan (formalin, pembusukan, organoleptik, Eber).</p>
+              </div>
+            </li>
+            <li>
+              <span class="tl-yr">2023</span>
+              <div class="tl-main">
+                <b>Cinematic Video Editor</b>
+                <em class="mono">CV AA Bintang Perkasa</em>
+                <p>Mengedit dokumentasi perjalanan menjadi video sinematik untuk pelanggan agen perjalanan.</p>
+              </div>
+            </li>
+          </ol>
+
+          <aside class="journey-notes">
+            <div class="note-block">
+              <h3 class="h-cap h-cap--ink mono">Prestasi</h3>
+              <ul class="note-list">
+                <li><b>Juara 1 Lomba Logo Lustrum HUT ke-60 SMA N 1 Sleman</b><span class="mono">2022</span></li>
+                <li><b>Juara 3 Lomba Video Kreatif Dies FMIPA UNY</b><span class="mono">2021</span></li>
+              </ul>
+            </div>
+            <div class="note-block">
+              <h3 class="h-cap h-cap--ink mono">Organisasi</h3>
+              <ul class="note-list">
+                <li><b>Kepala Departemen Jurnalistik, Himaki FMIPA UNY</b><span class="mono">2022 · staf 2021 · Dewan Pertimbangan 2023</span></li>
+                <li><b>Koordinator Publikasi, Dekorasi &amp; Dokumentasi</b><span class="mono">National Chemistry Fair 2022 · POSKIM 2021</span></li>
+                <li><b>Koordinator Sosialisasi &amp; Dokumentasi, KPUM FMIPA UNY</b><span class="mono">2021</span></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <div class="skills-head">
+          <p class="eyebrow eyebrow--ink mono">Kapabilitas</p>
+          <h3 class="h-sub-ed">Bidang keahlian</h3>
+        </div>
+        <ol class="skills-ledger">
+          <li><span class="sk-num">01</span><b>Web App &amp; SaaS</b><p>Autentikasi, langganan, pembayaran, dan panel admin yang siap dipakai.</p><small class="mono">Next.js · React · TypeScript · Supabase · Midtrans</small></li>
+          <li><span class="sk-num">02</span><b>AI &amp; Otomasi</b><p>Mengubah alur kerja manual menjadi otomatis lewat model bahasa &amp; visual.</p><small class="mono">Antigravity · Claude · Hermes · Muse · ChatGPT</small></li>
+          <li><span class="sk-num">03</span><b>Desktop &amp; Computer Vision</b><p>Aplikasi Windows offline dengan model AI lokal dan output cetak lossless.</p><small class="mono">Python · PySide6 · ONNX · U2Net / MODNet</small></li>
+          <li><span class="sk-num">04</span><b>Keamanan &amp; 3D</b><p>Enkripsi end-to-end, lisensi komersial, PWA, dan pengalaman 3D interaktif.</p><small class="mono">Web Crypto · Ed25519 · AES-GCM · Three.js</small></li>
+          <li><span class="sk-num">05</span><b>Desain, Packaging &amp; Foto</b><p>Identitas brand, kemasan 3D, fotografi, editing foto, dan video sinematik.</p><small class="mono">Illustrator · Photoshop · InDesign · Canva · VSCO</small></li>
+          <li><span class="sk-num">06</span><b>Bisnis &amp; Konten</b><p>Pengelolaan toko marketplace, strategi promosi, dan analisis penjualan.</p><small class="mono">E-commerce · Social media · CapCut · Filmora · OBS</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- CHAPTER 05 · FINALE & KONTAK (Velvet Dark + Spotlight)-->
+    <!-- Terinspirasi Yudha "THANK YOU 2026" + Filmstrip       -->
+    <!-- ===================================================== -->
+    <section class="band band--finale spotlight-zone sec reveal" id="kontak" data-theme="dark">
+      <div class="spotlight" aria-hidden="true"></div>
+      <div class="band__inner">
+        <div class="finale-top">
+          <div>
+            <p class="eyebrow mono"><span class="qmark" data-q="all"></span>05 / Kontak · Rumah utuh</p>
+            <h2 class="h-huge">Mari <em>berdiskusi.</em></h2>
+          </div>
+          <div class="finale-house" aria-hidden="true">
+            <svg class="rh-mark finale-house__mark" viewBox="0 0 304 304">
+              <path class="q1" d="M140 0V140H0A140 140 0 0 1 140 0Z"/>
+              <circle class="q2" cx="234" cy="70" r="70"/>
+              <rect class="q3" y="164" width="140" height="140" rx="14"/>
+              <path class="q4" d="M164 304V234A70 70 0 0 1 304 234V304Z"/>
+            </svg>
+            <p class="mono">Ram House Studio<br />Yogyakarta</p>
+          </div>
+        </div>
+
+        <div class="finale-grid">
+          <!-- Kiri: Kontak langsung tanpa kotak -->
+          <div class="finale-left">
+            <p class="finale-lead">
+              Punya ide proyek web, kebutuhan desain packaging, branding, atau kolaborasi kreatif?
+              Silakan pilih jalur tercepat untuk terhubung langsung.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <a href="#kontak" target="_blank" rel="noopener" id="waLink">
+                  <span class="c-orb c-orb--wa"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.79 14.08c-.24.69-1.42 1.31-1.97 1.39-.51.07-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.47c.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.6.86 2.09.94 2.24.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.17 1.41z"/></svg></span>
+                  <span class="c-meta"><small class="mono">WhatsApp</small><b id="waDisplay">Chat langsung via WhatsApp</b></span>
+                  <span class="c-arr">↗</span>
+                </a>
+              </li>
+              <li class="contact-list__email">
+                <a href="mailto:muhrhamd@gmail.com">
+                  <span class="c-orb"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                  <span class="c-meta"><small class="mono">Email</small><b>muhrhamd@gmail.com</b></span>
+                </a>
+                <button type="button" class="copy-pill mono" id="copyEmail" aria-label="Salin alamat email">Salin</button>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/muhammad-rhamdhani" target="_blank" rel="noopener">
+                  <span class="c-orb"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></span>
+                  <span class="c-meta"><small class="mono">LinkedIn</small><b>muhammad-rhamdhani</b></span>
+                  <span class="c-arr">↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/Ram-id" target="_blank" rel="noopener">
+                  <span class="c-orb"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.2-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.8-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></span>
+                  <span class="c-meta"><small class="mono">GitHub</small><b>github.com/Ram-id</b></span>
+                  <span class="c-arr">↗</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kanan: Form editorial underline (tanpa kotak) -->
+          <form class="line-form" id="contactForm">
+            <h3 class="h-cap mono">Kirim Brief Singkat</h3>
+            <div class="line-form__row">
+              <label><span>Nama</span><input type="text" name="nama" placeholder="Nama lengkap Anda" required autocomplete="name" /></label>
+              <label><span>Email</span><input type="email" name="email" placeholder="nama@email.com" required autocomplete="email" /></label>
+            </div>
+            <label><span>Ceritakan kebutuhan Anda</span><textarea name="pesan" rows="3" placeholder="Proyek web, desain packaging, branding, atau ide kolaborasi…" required></textarea></label>
+            <div class="line-form__foot">
+              <button type="submit" class="pill pill--gold pill--lg">Kirim pesan
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </button>
+              <p class="form__note" id="formNote" role="status"></p>
+            </div>
+          </form>
+        </div>
+
+        <!-- Film Strip Sinematik (Yudha motif) -->
+        <div class="film" id="film" aria-hidden="true"></div>
+
+        <footer class="footer">
+          <a href="#beranda" class="footer__brand">
+            <svg class="rh-mark footer__mark" viewBox="0 0 304 304" aria-hidden="true"><path class="q1" d="M140 0V140H0A140 140 0 0 1 140 0Z"/><circle class="q2" cx="234" cy="70" r="70"/><rect class="q3" y="164" width="140" height="140" rx="14"/><path class="q4" d="M164 304V234A70 70 0 0 1 304 234V304Z"/></svg>
+            <span>Muhammad Rhamdhani</span>
+          </a>
+          <p class="mono">© Ram House Studio · Yogyakarta, Indonesia</p>
+          <a href="#beranda" class="footer__top mono">Kembali ke atas ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="modal" aria-label="Detail karya">
+    <div class="modal__inner" id="modalBody"></div>
+  </dialog>
+
+  <script src="data/projects.js?v=28"></script>
+  <script src="script.js?v=37"></script>
+</body>
+</html>
